@@ -1,13 +1,12 @@
 # ArcGIS Pro Geographic Information System applied project
 
------------------------------
 Tools: ArcGIS Pro, GIS mapping, geocoding, spatial visualization
 
 Project Type: Progressive GIS skills development and applied research project
 
 Role: GIS Analyst / Student Researcher
 
-Focus: Spatial analysis of public-health and demographic data in Southern Californi
+Focus: Spatial analysis of public-health and demographic data in Southern California
 
 ----------------------
 
